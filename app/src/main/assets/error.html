@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1280, initial-scale=1.0">
+<title>NetOut — Offline</title>
+<style>
+  :root { color-scheme: dark; }
+  html,body{height:100%;margin:0}
+  body{
+    background:#0B0B0F;color:#fff;
+    font-family:system-ui,-apple-system,"Roboto",sans-serif;
+    display:flex;align-items:center;justify-content:center;text-align:center;
+  }
+  .wrap{max-width:720px;padding:40px}
+  .mark{font-size:64px;font-weight:800;letter-spacing:-2px;color:#E50914;margin:0 0 8px}
+  h1{font-size:34px;font-weight:600;margin:0 0 12px}
+  p{font-size:20px;line-height:1.5;color:#b9b9c3;margin:0 0 32px}
+  button{
+    font:inherit;font-size:22px;font-weight:600;
+    background:#E50914;color:#fff;border:0;border-radius:8px;
+    padding:16px 44px;cursor:pointer;
+  }
+  button:focus{
+    outline:4px solid #fff;outline-offset:4px;
+    transform:scale(1.05);transition:transform .15s ease-out;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="mark">NETOUT</p>
+    <h1>Can&rsquo;t reach NetOut</h1>
+    <p>Check that your TV is connected to the internet, then try again.</p>
+    <button id="retry" autofocus>Try again</button>
+  </div>
+<script>
+  var btn = document.getElementById('retry');
+  btn.focus();
+  function retry(){ location.href = 'https://netout.pages.dev/home?from=tv'; }
+  btn.addEventListener('click', retry);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); retry(); }
+  });
+</script>
+</body>
+</html>

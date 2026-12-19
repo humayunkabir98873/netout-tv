@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Android TV home-screen banner. The launcher renders this at 320x180dp.
+    Replace with a 320x180 PNG at res/drawable-xhdpi/tv_banner.png before a
+    Play Store release; the store listing also needs its own 1280x720 banner.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:startColor="#FF17171C"
+                android:endColor="#FF0B0B0F"
+                android:type="linear" />
+        </shape>
+    </item>
+    <item
+        android:gravity="center"
+        android:width="160dp"
+        android:height="90dp">
+        <vector
+            android:width="160dp"
+            android:height="90dp"
+            android:viewportWidth="160"
+            android:viewportHeight="90">
+            <path
+                android:fillColor="#E50914"
+                android:pathData="M26,27 L26,63 L36,63 L36,45 L52,63 L62,63 L62,27 L52,27 L52,45 L36,27 Z" />
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M72,27 h10 v27 h16 v9 h-26 Z" />
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M104,27 h30 v9 h-20 v5 h18 v8 h-18 v5 h20 v9 h-30 Z" />
+        </vector>
+    </item>
+</layer-list>
