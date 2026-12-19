@@ -256,3 +256,11 @@ simply produces an unsigned APK instead.
 - Blocking is host-based, so a new ad domain is blocked automatically (it is not
   on the allowlist), but a legitimate new player host must be added to
   `IN_APP_HOSTS` or playback will fail.
+
+## License
+
+[MIT](LICENSE).
+
+This covers the Android client in this repository only. It says nothing about
+the media reachable through the app: that content is served by third parties
+and is not distributed here. See *Content rights* above.
